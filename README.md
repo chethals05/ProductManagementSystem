@@ -233,7 +233,9 @@ Refer to `API-TESTING.md` for additional testing instructions.
 
 The project source code is maintained using Git and GitHub.
 
-GitHub repository: `https://github.com/YOUR-USERNAME/product-management-system`
+GitHub repository: [`https://github.com/YOUR-USERNAME/product-management-system`](https://github.com/chethals05/ProductManagementSystem)
+
+Deploy Link :https://productms-production.up.railway.app
 
 ## 12. Expected Outcome
 
